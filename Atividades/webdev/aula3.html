@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 3</title>
+
+    <style>
+        header{
+            color: red;
+        }
+
+        fieldset{
+            color:blue;
+        }
+
+        .dados-pessoais{
+            color: green;        
+        }
+         
+        #nome-usuario{
+            color:purple;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1> CADASTRO DE NOVO USUÁRIO </h1>
+    </header>
+    <main>
+        <form action="">
+            <fieldset>
+                <legend> Área de Cadastro </legend>
+                <fieldset  class="dados-pessoais">
+                    <legend> Dados Pessoais</legend>
+                    <label for="nome-usuario"> Nome completo: </label>
+                    <input type="text" id="nome-usuario" placeholder="Digite aqui seu nome">
+                    <br> 
+                    <label for="nasc-usuario"> Data de Nascimento: </label>
+                    <input type="date" id="nasc-usuario">
+                    <br> 
+                    <label for="email-usuario"> Email:</label>
+                    <input type="email" id="email-usuario" placeholder="Digite aqui seu email">
+                    <br> 
+                    <label for="genero-usuario"> Gênero: </label>
+                    <br>
+                    <input type="radio" id="genero-masculino" name="genero"value="masculino">
+                    <label for="genero-masculino"> Masculino </label> 
+                    <input type="radio" id="genero-feminino" name="genero" value="feminino">
+                    <label for="genero-feminino"> Feminino</label>
+                    <input type="radio" id="genero-desconhecido" name= "genero" value="desconhecido">
+                    <label for="genero-desconhecido"> Prefiro não dizer</label>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend> Endereço </legend>
+                    <br>
+                    <label for="logradouro-usuario"> Logradouro: </label>
+                    <input type="text" id="logradouro-usuario" placeholder="Digite aqui seu endereço">
+                    <br>
+                    <label for="numero-endereco-usuario"> Número:</label>
+                    <input type="number" id="numero-endereco-usuario" placeholder="Digite o número do lote">
+                    <label for="complemento-endereco-usuario"> Complemento (opcional):</label>
+                    <input type="text" id="complemento-endereco-usuario" placeholder="Ex: Apto. 301">
+                    <br>
+                    <label for="referencia-endereco-usuario"> Ponto de Referência (opcional):</label>
+                    <input type="text" id="referencia-endereco-usuario" placeholder="Ex: Próximo ao mercado">
+                    <br>
+                    <label for="cep-endereco-usuario"> CEP:</label>
+                    <input type="text" id="cep-endereco-usuario" placeholder="Digite seu CEP">
+                    <br>
+                    <label for="estado-endereco-usuario"> Estado: </label>
+                    <select name="estado" id="estado-endereco-usuario">
+                        <option value="DF"> DF </option>
+                        <option value="MG"> MG </option>
+                        <option value="RJ"> RJ </option>
+                        <option value="SP"> SP </option>
+                        <option value="SC"> SC </option>
+                        <option value="BA"> BA </option>
+                        <option value="outros"> outros... </option>
+                    </select>
+                </fieldset>
+            </fieldset>
+            <h3> Área de Feedback</h3>
+            <label for="feedback-usuario"> Deixe aqui o seu feedback: </label>
+            <br>
+            <textarea name="feedback" rows="5" id="feedback-usuario"></textarea>
+        </form>
+    </main>
+</body>
+</html>
