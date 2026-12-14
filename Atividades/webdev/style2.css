@@ -1,0 +1,92 @@
+
+
+body {
+    display: grid;
+    place-items: center;
+    font-family:'Courier New';
+    background-color: #e43561;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.caixa-externa{
+    margin: 40px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.caixa-borda{
+    border: 5px solid rgb(230, 125, 125);
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 15px;
+    max-width: 450px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 6px;
+}
+
+.texto-instrucao{
+    padding: 25px;
+    background-color:#e43561;
+    color: #ffffff;
+}
+
+.input-padrao{
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 10 px;
+    box-sizing: border-box;
+}
+
+.input-ajustado{
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 10 px;
+    box-sizing: border-box;
+}
+/* quando especificar margin e padding dá para colocar mais de um valor, o 1º é para o topo e o 2º para o lado (se tiver 2) e se tiver 4 o primeiro é top, o segundo é bottom, o terceiro é left e o quarto é right */
+.botao-enviar{
+    padding: 15px  25px;
+    margin: 15px;
+    border: 5px solid #0cabb1;
+    background-color: #13d0d6;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 5px;
+    grid-column: 2;
+    justify-content: end;
+}
+/* para aplicar o efeito é só colocar o :hover ou focus */
+/* hover só aplica se o mouse passa por cima */
+.botao-hover:hover{
+    padding: 15px  25px;
+    margin: 15px;
+    border: 5px solid #0cabb1;
+    background-color: #13d0d6;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+/* só aplica se clicar - focus */
+.botao-focus:focus{
+    padding: 15px  25px;
+    margin: 15px;
+    border: 5px solid #0cabb1;
+    background-color: #13d0d6;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+/* box sizing resolve o problema da caixa sair pra fora da tela */
+/* box-sizing : border-box */
+/* box-sizing: content-box explode */
